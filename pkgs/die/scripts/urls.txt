@@ -5163,6 +5163,7 @@ https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.87.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.88.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2025.89.tar.gz
 https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2026.94.tar.gz
+https://github.com/mkj/dropbear/archive/refs/tags/DROPBEAR_2026.95.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.6.1.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.7.tar.gz
 https://github.com/mlichvar/chrony/archive/refs/tags/4.8.tar.gz
