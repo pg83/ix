@@ -809,6 +809,7 @@ https://downloads.sourceforge.net/project/jamvm/jamvm/JamVM%201.5.1/jamvm-1.5.1.
 https://downloads.sourceforge.net/project/jamvm/jamvm/JamVM%202.0.0/jamvm-2.0.0.tar.gz
 https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
 https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz
+https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz
 https://downloads.sourceforge.net/project/libb64/libb64/libb64/libb64-1.2.src.zip
 https://downloads.sourceforge.net/project/libpng-apng/libpng16/1.6.43/libpng-1.6.43-apng.patch.gz
 https://downloads.sourceforge.net/project/libpng-apng/libpng16/1.6.48/libpng-1.6.48-apng.patch.gz
