@@ -27,12 +27,6 @@ bld/nasm
 bld/gettext
 {% endblock %}
 
-{% block patch %}
-patch -p1 <<'EOF'
-{% include 'id3v2-utf8.patch' %}
-EOF
-{% endblock %}
-
 {% block configure_flags %}
 --enable-nasm
 {% endblock %}
