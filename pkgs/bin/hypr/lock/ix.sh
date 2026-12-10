@@ -5,12 +5,12 @@ hyprlock
 {% endblock %}
 
 {% block version %}
-0.9.7
+0.9.8
 {% endblock %}
 
 {% block fetch %}
 https://github.com/hyprwm/hyprlock/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-01145790570ffabd31e9b528c517bdccae76f36e72d733f00c2696d9c3bf2c88
+5b6be889bf4ee1ef4f2fd61d798ae3f40c01a220a92e3abbef8fa4f520ecfc23
 {% endblock %}
 
 {% block bld_libs %}
