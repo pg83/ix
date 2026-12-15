@@ -5,12 +5,12 @@ libgit2
 {% endblock %}
 
 {% block version %}
-1.9.7
+1.9.8
 {% endblock %}
 
 {% block fetch %}
 https://github.com/libgit2/libgit2/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7
+392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff
 {% endblock %}
 
 {% block lib_deps %}

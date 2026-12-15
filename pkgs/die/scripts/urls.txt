@@ -4705,6 +4705,7 @@ https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.0.tar.gz
 https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.1.tar.gz
 https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.2.tar.gz
 https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz
+https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.8.tar.gz
 https://github.com/libical/libical/archive/refs/tags/v3.0.16.tar.gz
 https://github.com/libical/libical/archive/refs/tags/v3.0.17.tar.gz
 https://github.com/libical/libical/archive/refs/tags/v3.0.18.tar.gz
