@@ -1,7 +1,7 @@
 {% extends '//die/c/make.sh' %}
 
 {% block version %}
-2.57r
+2.62
 {% endblock %}
 
 {% block pkg_name %}
@@ -10,7 +10,7 @@ uasm
 
 {% block fetch %}
 https://github.com/Terraspace/UASM/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-09fa69445f2af47551e82819d024e6b4b629fcfd47af4a22ccffbf37714230e5
+75533785662ad6328ba73ccf8189c1668e9a643473ff7a8a243d77ee84bc8b1e
 {% endblock %}
 
 {% block bld_libs %}

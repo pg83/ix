@@ -2393,6 +2393,7 @@ https://github.com/TartanLlama/expected/archive/refs/tags/v1.2.0.tar.gz
 https://github.com/TartanLlama/expected/archive/refs/tags/v1.3.1.tar.gz
 https://github.com/Terraspace/UASM/archive/refs/tags/v2.56.2.tar.gz
 https://github.com/Terraspace/UASM/archive/refs/tags/v2.57r.tar.gz
+https://github.com/Terraspace/UASM/archive/refs/tags/v2.62.tar.gz
 https://github.com/Tessil/robin-map/archive/refs/tags/v1.2.1.tar.gz
 https://github.com/Tessil/robin-map/archive/refs/tags/v1.4.0.tar.gz
 https://github.com/Tessil/robin-map/archive/refs/tags/v1.4.1.tar.gz
