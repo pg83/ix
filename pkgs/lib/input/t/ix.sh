@@ -5,12 +5,12 @@ libinput
 {% endblock %}
 
 {% block version %}
-1.33.0
+1.33.1
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.freedesktop.org/libinput/libinput/-/archive/{{self.version().strip()}}/libinput-{{self.version().strip()}}.tar.bz2
-86e66f5410c3a1f8b7d476fe288784f6288ee43275445c9177a9d550939796ac
+3e76b6840a74ad2392cf03bfa16ca21209ed555e1c50c7bc193821c9c209053b
 {% endblock %}
 
 {% block bld_libs %}
