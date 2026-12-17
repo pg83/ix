@@ -5074,6 +5074,7 @@ https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.38.tar.gz
 https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.39.tar.gz
 https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.42.tar.gz
 https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.43.1.tar.gz
+https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.43.2.tar.gz
 https://github.com/martijnvanbrummelen/nwipe/archive/refs/tags/v0.43.tar.gz
 https://github.com/martin-cs/symfpu/archive/40bdec00e99f8ea1b96c3dac0a05eed11c541639.tar.gz
 https://github.com/martinrotter/rssguard/archive/refs/tags/4.8.5.tar.gz
