@@ -8035,6 +8035,7 @@ https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v2.4/libcerf-v2.4.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v2.5/libcerf-v2.5.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.0/libcerf-v3.0.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.1/libcerf-v3.1.tar.bz2
+https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.10/libcerf-v3.10.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.2/libcerf-v3.2.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.3/libcerf-v3.3.tar.bz2
 https://jugit.fz-juelich.de/mlz/libcerf/-/archive/v3.4/libcerf-v3.4.tar.bz2
