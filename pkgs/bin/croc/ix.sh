@@ -5,7 +5,7 @@ croc
 {% endblock %}
 
 {% block version %}
-11.7.3
+11.7.4
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/schollz/croc/archive/refs/tags/v{{self.version().strip()}}.ta
 {% endblock %}
 
 {% block go_sha %}
-0430131c8d0b939d16a94dc709b1b1f139204c3ad567d3bce369bd0242e924db
+8bb92ce3e8cb4d854eac63b3d4c464afb14fb1dcdf160b995d391de18e4d2abf
 {% endblock %}
 
 {% block go_bins %}
