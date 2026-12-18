@@ -5,14 +5,14 @@ codex
 {% endblock %}
 
 {% block version %}
-0.178.0
+0.179.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/openai/codex/releases/download/rust-v{{self.version().strip()}}/codex-x86_64-unknown-linux-musl.tar.gz
-0509630fd2a65c6dd96b3bb6fdd7e3922c78899b324be86748f6fc3535b8705f
+8b465d21c85547983e2b4c789f5c05075b746fcff7cd67455b65481c78c93e74
 https://github.com/openai/codex/releases/download/rust-v{{self.version().strip()}}/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz
-66685c35e777bb019458795df0a1ac4865dd3e3e7c489fc703d45c2198108112
+38d6eed0a9bd7c7aad9d038c9a9c3bad36edf669b9523aec4723abef11b3763a
 {% endblock %}
 
 {% block step_unpack %}
