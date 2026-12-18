@@ -16,12 +16,12 @@ claude-code
 {% endblock %}
 
 {% block version %}
-2.1.351
+2.1.352
 {% endblock %}
 
 {% block fetch %}
 https://downloads.claude.ai/claude-code-releases/{{self.version().strip()}}/linux-x64/claude
-cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850
+8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa
 {% endblock %}
 
 {% block lib_deps %}
