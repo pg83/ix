@@ -5,12 +5,12 @@ haproxy
 {% endblock %}
 
 {% block version %}
-3.5.0
+3.5.1
 {% endblock %}
 
 {% block fetch %}
 https://www.haproxy.org/download/{{self.version().strip() | field(0)}}.{{self.version().strip() | field(1)}}/src/haproxy-{{self.version().strip()}}.tar.gz
-0b020ef39f9dc4eaa1e27bbb66c857666bbf0564530153fe4adf66fd62924d6c
+a3913d802e364dfe6be7d4ccea4b52960167b5a7060933a262b904b39242ec9f
 {% endblock %}
 
 {% block bld_libs %}
