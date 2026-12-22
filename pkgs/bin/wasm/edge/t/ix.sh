@@ -5,12 +5,12 @@ WasmEdge
 {% endblock %}
 
 {% block version %}
-0.18.2
+0.19.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/WasmEdge/WasmEdge/archive/refs/tags/{{self.version().strip()}}.tar.gz
-4c2223346debcb5d6e69bb3767b2462460d7e6b593327a95e26c4b9c3fafd9a9
+44021d21515996e998447e747598b3b63e7fd3702fc02bbd932ac04add1c09d1
 {% endblock %}
 
 {% block bld_libs %}
