@@ -381,6 +381,7 @@ https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.9.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.1.13.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.11.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.1.tar.xz
+https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.3.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.4.tar.xz
 https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.5.tar.xz
