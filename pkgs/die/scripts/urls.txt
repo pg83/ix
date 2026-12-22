@@ -4375,6 +4375,7 @@ https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.20-RELEASE.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.20.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.21-RELEASE.tar.gz
 https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.22-RELEASE.tar.gz
+https://github.com/jedisct1/libsodium/archive/refs/tags/1.0.23-RELEASE.tar.gz
 https://github.com/jemalloc/jemalloc/archive/refs/tags/5.3.0.tar.gz
 https://github.com/jemalloc/jemalloc/archive/refs/tags/5.3.1.tar.gz
 https://github.com/jemalloc/jemalloc/archive/refs/tags/5.4.0.tar.gz
