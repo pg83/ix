@@ -5,12 +5,12 @@ libunicode
 {% endblock %}
 
 {% block version %}
-0.9.5
+0.10.0
 {% endblock %}
 
 {% block fetch %}
 https://github.com/contour-terminal/libunicode/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-7c619227c9866ee90c6443a7382df11306619a00c561a76b0a973882bc7b82e2
+4e464495bd399fda956c5649c92157ef3d4591fbd194b4499a000f1c02386c2f
 https://www.unicode.org/Public/17.0.0/ucd/UCD.zip
 2066d1909b2ea93916ce092da1c0ee4808ea3ef8407c94b4f14f5b7eb263d28e
 {% endblock %}
