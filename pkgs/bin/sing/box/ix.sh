@@ -5,7 +5,7 @@ sing-box
 {% endblock %}
 
 {% block version %}
-1.14.9
+1.14.10
 {% endblock %}
 
 {% block go_url %}
@@ -13,7 +13,7 @@ https://github.com/SagerNet/sing-box/archive/refs/tags/v{{self.version().strip()
 {% endblock %}
 
 {% block go_sha %}
-9ce22b4f5076304df701de736f7dd1d80b29e0f49422f7d3a183b9fb7ef24c3a
+e478e925d7ad942a20f97095b2d659308ea81b1d2ca0ae192cd56fc95f2ea5d0
 {% endblock %}
 
 {% block step_unpack %}
