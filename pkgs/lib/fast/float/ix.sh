@@ -5,12 +5,12 @@ fast_float
 {% endblock %}
 
 {% block version %}
-9.0.1
+9.0.2
 {% endblock %}
 
 {% block fetch %}
 https://github.com/fastfloat/fast_float/archive/refs/tags/v{{self.version().strip()}}.tar.gz
-d17f29096a4a05562eff5f9480deac1173ba860c39c44e46e974de7536a5ae8c
+9626c2e310e0ae2f96efb971ccfa612c92fe9a3a4b13620098bf95feaf9b25a6
 {% endblock %}
 
 {% block lib_deps %}
