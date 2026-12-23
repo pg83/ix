@@ -5,12 +5,12 @@ evince
 {% endblock %}
 
 {% block version %}
-48.6
+48.7
 {% endblock %}
 
 {% block fetch %}
 https://download.gnome.org/sources/evince/48/evince-{{self.version().strip()}}.tar.xz
-94aa305ecab7588fd72862489bb1cc75148a8f3a5f993ed33e6a30d2671c473f
+a8f2a33fd417a9def45373ed2254a3129c702731115682471b457da047b6b830
 {% endblock %}
 
 {% block modules %}
