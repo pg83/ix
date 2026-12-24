@@ -5,7 +5,7 @@ inotify-tools
 {% endblock %}
 
 {% block version %}
-4.26.302
+4.26.310
 {% endblock %}
 
 {% block cargo_url %}
