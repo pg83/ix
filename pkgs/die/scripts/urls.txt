@@ -5203,6 +5203,7 @@ https://github.com/microsoft/cascadia-code/archive/refs/tags/v2407.24.tar.gz
 https://github.com/microsoft/edit/archive/refs/tags/v1.2.0.tar.gz
 https://github.com/microsoft/edit/archive/refs/tags/v1.2.1.tar.gz
 https://github.com/microsoft/edit/archive/refs/tags/v2.0.0.tar.gz
+https://github.com/microsoft/edit/archive/refs/tags/v2.1.0.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v1.7.6.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v1.8.2.tar.gz
 https://github.com/microsoft/mimalloc/archive/refs/tags/v1.8.9.tar.gz
