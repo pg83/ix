@@ -5,12 +5,12 @@ gnome-text-editor
 {% endblock %}
 
 {% block version %}
-51.0
+51.1
 {% endblock %}
 
 {% block fetch %}
 https://gitlab.gnome.org/GNOME/gnome-text-editor/-/archive/{{self.version().strip()}}/gnome-text-editor-{{self.version().strip()}}.tar.bz2
-d54e2fd850d250b05a2ed642884200b381843d1de9e8151f60ae84e65aa095c3
+a2c8d5dcf1aed4459eaf6a90c4b7d2eec84adad34ef4645092867d816382fb4d
 {% endblock %}
 
 {% block bld_libs %}
