@@ -2830,6 +2830,7 @@ https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.12.tar
 https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.13.tar.gz
 https://github.com/axel-download-accelerator/axel/archive/refs/tags/v2.17.14.tar.gz
 https://github.com/beltoforion/muparser/archive/refs/tags/v2.3.5.tar.gz
+https://github.com/beltoforion/muparser/archive/refs/tags/v2.4.0.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.24.0.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.25.0.tar.gz
 https://github.com/benhoyt/goawk/archive/refs/tags/v1.26.0.tar.gz
